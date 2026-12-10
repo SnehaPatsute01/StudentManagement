@@ -1,1 +1,1 @@
-# StudentManagement
+# student management system 
